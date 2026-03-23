@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Regalo de Primavera para Ti</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="musica-fondo" loop>
+        <source src="assets/cancion.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="pantalla-inicial">
+        <div class="contenedor-semilla">
+            <p class="instruccion">Haz clic en la semilla para empezar</p>
+            <div id="semilla" onclick="iniciarMagia()">🌱</div>
+        </div>
+    </div>
+
+    <div id="escenario-primavera" class="oculto">
+        
+        <div id="bloque-texto">
+            <div class="tarjeta-mensaje">
+                <h1>Querida Daniela</h1>
+                <div class="cuerpo-texto">
+                    <p>Es primavera, temporada de días mas largos y el florecimiento de la naturaleza. Atravesamos por un momento confuso en el que el futuro se vislumbra incierto, sin embargo y con riesgo de excederme, quiero tener un detalle contigo. </p>
+                    <p>Porque aunque lo mejor sea no estar juntos en el momento, eso no borra lo que siento por ti, el cariño y el deseo por tu bienestar. Así como un invierno no logra borrar la momería de una primavera, hoy solo quiero te sientas querida y especial, quizá no era lo que esperabas, pero creo es lo que mereces. </p>
+                    <p>Seguiré respetando nuestra situación, aclaro que esto no trata de cambiar eso, solo quiero tengas presente que puedes contar conmigo, en buenos y malos momentos. Y así como no te faltarán flores en esta primavera , tampoco te faltaré yo.
+</p>
+                    <p class="firma">Disfruta tus flores</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="bloque-arbol">
+            <canvas id="lienzo-arbol"></canvas>
+            
+            <div id="contenedor-flores">
+                </div>
+        </div>
+    </div>
+
+    <div id="visor-fotos" class="oculto" onclick="cerrarVisor()">
+        <div class="contenido-visor">
+            <span class="cerrar">&times;</span>
+            <img id="foto-ampliada" src="" alt="Recuerdo">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
